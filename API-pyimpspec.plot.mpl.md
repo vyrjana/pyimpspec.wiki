@@ -1,19 +1,3 @@
-**Table of Contents**
-
-- [pyimpspec.plot.mpl](#pyimpspec-plot-mpl)
-	- [plot_bode](#pyimpspec-plot-mpl-plot_bode)
-	- [plot_circuit](#pyimpspec-plot-mpl-plot_circuit)
-	- [plot_data](#pyimpspec-plot-mpl-plot_data)
-	- [plot_exploratory_tests](#pyimpspec-plot-mpl-plot_exploratory_tests)
-	- [plot_fit](#pyimpspec-plot-mpl-plot_fit)
-	- [plot_mu_xps](#pyimpspec-plot-mpl-plot_mu_xps)
-	- [plot_nyquist](#pyimpspec-plot-mpl-plot_nyquist)
-	- [plot_residual](#pyimpspec-plot-mpl-plot_residual)
-
-
-
-# **pyimpspec.plot.mpl**
-
 ## **pyimpspec.plot.mpl.plot_bode**
 
 
