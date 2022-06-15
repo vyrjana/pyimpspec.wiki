@@ -6,5 +6,6 @@ Welcome to the pyimpspec wiki!
   - [Kramers-Kronig test results](https://github.com/vyrjana/pyimpspec/wiki/API-(data-validation))
   - [Elements](https://github.com/vyrjana/pyimpspec/wiki/API-(elements))
   - [Circuits](https://github.com/vyrjana/pyimpspec/wiki/API-(circuits))
+  - [Equivalent circuit fitting results](https://github.com/vyrjana/pyimpspec/wiki/API-(circuit-fitting))
   - Plotting
     - [matplotlib](https://github.com/vyrjana/pyimpspec/wiki/API-(plot.mpl))
